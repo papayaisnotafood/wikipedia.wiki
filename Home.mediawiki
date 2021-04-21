@@ -6,7 +6,7 @@
    |sleep|offline = 閣下的留言將於稍後回覆
    |busy|away|break|wikibreak|holiday = 暫時或未能回覆閣下的留言
    |歡迎於討論頁留言
-   }}。（[https://zh.wikipedia.org/w/index.php?title=User:Jonathan5566/Status&action=edit 更新]）}}{{Userpage}}
+   }}。（[https://zh.wikipedia.org/w/index.php?title=User:Jonathan5566/Status&action=edit 更新]）}}
 
 <bdi>如果本人因意外事件去世，除非另有聲明，否則由本人生成的所有內容將均可在CC-BY版權協議下使用。</bdi>
 
